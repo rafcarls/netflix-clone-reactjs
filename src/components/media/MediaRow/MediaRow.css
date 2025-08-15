@@ -1,0 +1,98 @@
+:root {
+    --media-row-height: 225px;
+}
+
+.media-row {
+    margin: 30px 0px 0px 0px;
+    position: relative;
+}
+
+.media-row__title {
+    margin-top: 0;
+    margin-left: 30px;
+}
+
+.media-row__container {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.media-row__list-wrapper {
+    padding-left: 30px;
+    position: relative;
+    flex: 1;
+    overflow-x: hidden;
+}
+
+.media-row__list {
+    padding-left: 0;
+    margin-bottom: 0;
+    margin-top: 0;
+    display: flex;
+    width: max-content;
+    transition: all ease 0.5s;
+}
+
+.media-row__item {
+    margin-right: 10px;
+    display: inline-block;
+    width: 150px;
+    height: var(--media-row-height);
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.media-row__item-image {
+    padding: 8px 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all ease 0.2s;
+}
+
+.media-row__item-image:hover {
+    padding: 0;
+    transform: scale(1.05);
+}
+
+.media-row__left,
+.media-row__right {
+    position: absolute;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: var(--media-row-height);
+    z-index: 1;
+    overflow: hidden;
+    cursor: pointer;
+    background-color: rgba(0, 0, 0, 0.6);
+    opacity: 0;
+    transition: all ease 0.5s;
+}
+
+.media-row__left {
+    left: 0;
+}
+
+.media-row__right {
+    right: 0;
+}
+
+.media-row:hover .media-row__left,
+.media-row:hover .media-row__right {
+    opacity: 1;
+}
+
+svg.media-row__icon {
+    font-size: 50px;
+}
+
+@media (max-width: 760px) {
+    .media-row__left,
+    .media-row__right {
+        opacity: 1;
+    }
+}

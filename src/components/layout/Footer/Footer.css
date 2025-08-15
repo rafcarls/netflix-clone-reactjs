@@ -1,0 +1,39 @@
+.footer {
+    margin: 24px 0;
+    text-align: center;
+}
+
+.footer__copyright {
+    margin: 0 3px 3px 3px;
+}
+
+.footer__attribution {
+    margin: 0 3px 3px 3px;
+}
+
+.footer__disclaimer {
+    margin: 0 3px 3px 3px;
+}
+
+.footer__netflix-brand {
+    color: #e50914;
+    font-weight: bold;
+}
+
+.footer__tmdb-link {
+    color: #11b6dd;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.footer__tmdb-link:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 760px) {
+    .footer__copyright,
+    .footer__attribution,
+    .footer__disclaimer {
+        font-size: 14px;
+    }
+}
